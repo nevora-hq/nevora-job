@@ -2,8 +2,7 @@
 thumbnail: "/images/articles/fukugyo-minaoshi-kijun-thumb.webp"
 title: "副業を続けるか迷ったら｜数か月後に見直す5つの記録と、決める前の線"
 description: "副業を数か月続けて迷ったら、毎週1行の記録を3か月ぶん並べ、先に決めた線に照らします。残す5項目と、続ける・減らす・形を変える・やめるの行き先の選び方を整理します。"
-date: "2026-12-11"
-publishAt: "2026-12-11T19:52:00+09:00"
+date: "2026-12-12"
 category: "副業の始め方"
 tags: ["副業 続ける 迷う", "副業 見直し", "副業 やめる 判断", "副業 記録 取り方", "副業 減らす"]
 sectionAlternate: false
