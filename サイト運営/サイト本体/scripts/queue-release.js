@@ -26,6 +26,23 @@ const {
   toDateStr,
 } = require("./queue-lib");
 
+const LEDGER = path.join(__dirname, "..", "lib", "permalinkMap.js");
+
+// 公開日に合わせて slug が変わったら、URL台帳のキーと本文中の /posts/<旧slug> リンクも付け替える。
+// (付け替えないと、その記事は旧形式の /posts/<slug> で公開される)
+function renameSlug(oldSlug, newSlug) {
+  const replaceIn = (file, from, to) => {
+    const s = fs.readFileSync(file, "utf8");
+    if (s.includes(from)) fs.writeFileSync(file, s.split(from).join(to), "utf8");
+  };
+  replaceIn(LEDGER, `"${oldSlug}":`, `"${newSlug}":`);
+  for (const dir of [QUEUE_DIR, PUBLISHED_DIR]) {
+    for (const f of fs.readdirSync(dir).filter((f) => f.endsWith(".md"))) {
+      replaceIn(path.join(dir, f), `/posts/${oldSlug}`, `/posts/${newSlug}`);
+    }
+  }
+}
+
 function main() {
   const dryRun = process.argv.includes("--dry-run");
   const now = new Date();
@@ -62,6 +79,9 @@ function main() {
       raw = removeTopLevelKey(raw, "publishAt");
       fs.writeFileSync(destPath, raw, "utf8");
       fs.rmSync(item.filePath, { force: true });
+      if (newFilename !== item.filename) {
+        renameSlug(item.filename.replace(/\.md$/, ""), newFilename.replace(/\.md$/, ""));
+      }
     }
     released.push({ title: item.title, slug: newFilename.replace(/\.md$/, "") });
   }

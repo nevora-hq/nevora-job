@@ -29,14 +29,14 @@ const PERMALINKS = {
   // 副業の始め方
   "2026-09-25_fukugyo-kaigyo-todoke-aoiro": "start/registration/business-start-notice-01",
   "2026-10-27_fukugyo-shoki-hiyo-ikura": "start/preparation/initial-cost-01",
-  "2026-12-11_fukugyo-minaoshi-kijun": "start/review/continue-or-quit-01",
+  "2026-12-12_fukugyo-minaoshi-kijun": "start/review/continue-or-quit-01",
   "fukugyo-jinzu-data-hajimekata": "start/statistics/side-job-ratio-01",
   // 副業の基礎知識
   "2026-09-11_fukugyo-data-de-miru-genjo": "basics/statistics/headcount-trend-01",
   "fukugyo-kigyo-ninchi-wariai": "basics/company-rules/permission-rate-01",
   "fukugyo-shugyokisoku-kakunin": "basics/company-rules/work-rules-01",
   "2026-10-26_fukugyo-shinsei-sho-kakikata": "basics/company-rules/application-form-01",
-  "2026-12-04_fukugyo-kyogyo-higyo-gyoshu": "basics/company-rules/competing-work-01",
+  "2026-12-05_fukugyo-kyogyo-higyo-gyoshu": "basics/company-rules/competing-work-01",
   "fukugyo-fuyo-130man-kabe": "basics/dependents/wall-130-01",
   // 税金・確定申告
   "fukugyo-kakutei-shinkoku-20man": "tax/filing/threshold-01",

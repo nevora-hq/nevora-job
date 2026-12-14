@@ -55,7 +55,7 @@ jobs:
         run: |
           git config user.name "nevora-publish-bot"
           git config user.email "kokim8241@gmail.com"
-          git add -A "サイト運営/記事データ"
+          git add -A "サイト運営/記事データ" "サイト運営/サイト本体/lib/permalinkMap.js"
           if git diff --cached --quiet; then
             echo "コミット対象の変更がありません"
             exit 0

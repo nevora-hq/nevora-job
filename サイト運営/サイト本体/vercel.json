@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/posts/2026-12-12_fukugyo-minaoshi-kijun", "destination": "/posts/start/review/continue-or-quit-01", "permanent": true },
+    { "source": "/posts/2026-12-05_fukugyo-kyogyo-higyo-gyoshu", "destination": "/posts/basics/company-rules/competing-work-01", "permanent": true }
+  ]
+}
