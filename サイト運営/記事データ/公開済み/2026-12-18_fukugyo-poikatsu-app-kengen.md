@@ -135,7 +135,6 @@ sources:
     type: "primary"
     url: "https://support.google.com/googleplay/android-developer/answer/6048248?hl=ja"
 date: "2026-12-18"
-publishAt: "2026-12-18T16:14:00+09:00"
 ---
 
 ポイ活アプリを入れた直後、位置情報や連絡先の許可画面が次々に出てきて、とりあえず「許可」を押しそうになったことはありませんか💦 すでに全部許可してしまった人も、画面をあまり読まずに押してきた人も、この先で確かめられます。
