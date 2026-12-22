@@ -72,7 +72,7 @@ const PERMALINKS = {
   "2026-10-24_fukugyo-sedori-rieki-keisan": "resale/profit/calculation-01",
   "fukugyo-sedori-kobutsusho-kyoka": "resale/legal/antique-license-01",
   "2026-11-24_fukugyo-furima-shuppin-kinshi": "resale/legal/prohibited-items-01",
-  "2026-12-22_fukugyo-sedori-kimatsu-zaiko": "resale/accounting/year-end-stock-01",
+  "2026-12-23_fukugyo-sedori-kimatsu-zaiko": "resale/accounting/year-end-stock-01",
   // ブログ・アフィリエイト
   "fukugyo-blog-shunyuka-nagare": "blog-affiliate/disclosure/ad-label-01",
   "2026-10-10_fukugyo-asp-hikaku-shoshinsha": "blog-affiliate/asp/comparison-01",
