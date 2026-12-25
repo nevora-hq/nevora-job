@@ -5,7 +5,6 @@ description: "副業をすると社会保険はどう変わるかを、副業の
 category: "税金・確定申告"
 tags: ["副業 社会保険", "副業 社会保険 加入", "二以上事業所勤務届", "ダブルワーク 保険料", "副業 雇用 業務委託"]
 date: "2026-12-25"
-publishAt: "2026-12-25T17:49:00+09:00"
 sectionAlternate: false
 pinImageTitle: "副業と社会保険の加入"
 summaryPoints:
