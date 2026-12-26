@@ -31,6 +31,7 @@ const PERMALINKS = {
   "2026-10-27_fukugyo-shoki-hiyo-ikura": "start/preparation/initial-cost-01",
   "2026-12-12_fukugyo-minaoshi-kijun": "start/review/continue-or-quit-01",
   "fukugyo-jinzu-data-hajimekata": "start/statistics/side-job-ratio-01",
+  "2027-02-09_fukugyo-sns-honmei-kaisha": "start/sns/anonymous-posting-01",
   // 副業の基礎知識
   "2026-09-11_fukugyo-data-de-miru-genjo": "basics/statistics/headcount-trend-01",
   "fukugyo-kigyo-ninchi-wariai": "basics/company-rules/permission-rate-01",
@@ -38,6 +39,7 @@ const PERMALINKS = {
   "2026-10-26_fukugyo-shinsei-sho-kakikata": "basics/company-rules/application-form-01",
   "2026-12-05_fukugyo-kyogyo-higyo-gyoshu": "basics/company-rules/competing-work-01",
   "fukugyo-fuyo-130man-kabe": "basics/dependents/wall-130-01",
+  "2027-01-22_fukugyo-komuin-fukugyo-kyoka": "basics/public-servants/permission-01",
   // 税金・確定申告
   "fukugyo-kakutei-shinkoku-20man": "tax/filing/threshold-01",
   "2027-01-01_fukugyo-sonekitsusan": "tax/filing/loss-offset-01",
@@ -47,6 +49,7 @@ const PERMALINKS = {
   "2026-09-08_fukugyo-chobo-shorui-hozon": "tax/records/receipt-retention-01",
   "2026-09-29_fukugyo-keihi-kaji-anbun": "tax/expenses/home-ratio-01",
   "2026-12-25_fukugyo-shakai-hoken": "tax/insurance/side-job-enrollment-01",
+  "2027-01-19_fukugyo-furusato-wanstop": "tax/furusato/one-stop-01",
   // 在宅ワーク・働き方
   "fukugyo-zaitaku-jikan-kenko": "work-style/working-hours/aggregation-01",
   "2026-09-22_fukugyo-jikan-nenshutsu": "work-style/time/finding-slots-01",
@@ -57,48 +60,60 @@ const PERMALINKS = {
   "fukugyo-webwriting-anken-kakutoku": "writing/getting-jobs/no-experience-01",
   "2026-11-06_fukugyo-webwriter-tanka-koushou": "writing/rates/negotiation-01",
   "2027-01-02_fukugyo-writer-shusei-hani": "writing/contract/revision-scope-01",
+  "2027-01-11_fukugyo-copipe-check-hikiyo": "writing/quality/copy-check-01",
+  "2027-02-12_fukugyo-writer-kosei-hyoki": "writing/quality/proofreading-01",
   // デザイン・動画編集
   "2026-09-15_fukugyo-design-jisseki-tsukurikata": "design-video/portfolio/publish-ok-01",
   "2026-11-14_fukugyo-design-chosakuken-nohin": "design-video/portfolio/publish-ok-02",
   "2026-09-19_fukugyo-douga-henshu-hajimekata": "design-video/video-editing/bgm-font-01",
   "2026-10-11_fukugyo-douga-henshu-noukin-made": "design-video/video-editing/first-job-01",
   "2026-11-17_fukugyo-douga-mitsumori": "design-video/video-editing/quote-01",
+  "2027-01-26_fukugyo-logo-shohyo-kakunin": "design-video/logo/trademark-check-01",
   // プログラミング・IT
   "fukugyo-programming-gakushu-roadmap": "programming/learning/roadmap-01",
   "2026-11-20_fukugyo-engineer-boshu-yoko": "programming/jobs/listing-01",
   "2026-11-21_fukugyo-engineer-nda-seika": "programming/contract/nda-01",
   "2026-11-03_fukugyo-ukeoi-jun-inin-chigai": "programming/contract/contract-type-01",
+  "2027-01-12_fukugyo-engineer-casual-mendan": "programming/jobs/casual-interview-01",
   // せどり・物販
   "2026-10-24_fukugyo-sedori-rieki-keisan": "resale/profit/calculation-01",
   "fukugyo-sedori-kobutsusho-kyoka": "resale/legal/antique-license-01",
   "2026-11-24_fukugyo-furima-shuppin-kinshi": "resale/legal/prohibited-items-01",
   "2026-12-23_fukugyo-sedori-kimatsu-zaiko": "resale/accounting/year-end-stock-01",
+  "2027-02-05_fukugyo-sedori-setsumei-chigai": "resale/trouble/description-mismatch-01",
   // ブログ・アフィリエイト
   "fukugyo-blog-shunyuka-nagare": "blog-affiliate/disclosure/ad-label-01",
   "2026-10-10_fukugyo-asp-hikaku-shoshinsha": "blog-affiliate/asp/comparison-01",
   "2026-10-11_fukugyo-blog-affiliate-shikumi-okane": "blog-affiliate/asp/payment-flow-01",
   "2026-11-10_fukugyo-blog-keihi-server": "blog-affiliate/expenses/server-domain-01",
+  "2027-01-05_fukugyo-blog-free-sozai-kiyaku": "blog-affiliate/materials/free-images-01",
   // スキル販売・クラウドソーシング
   "fukugyo-freelance-ho-torihiki": "skill-market/law/freelance-act-01",
   "2026-10-13_fukugyo-coconala-tesuryo-tedori": "skill-market/fees/coconala-01",
   "2026-11-13_fukugyo-compe-mushu": "skill-market/risk/unpaid-contest-01",
   "2026-12-29_fukugyo-skill-chokusetsu-torihiki": "skill-market/risk/direct-dealing-01",
   "2026-10-02_fukugyo-shigoto-nyushu-keiro": "skill-market/getting-jobs/channels-01",
+  "2027-01-08_fukugyo-coconala-shuppin-skill": "skill-market/selling/listing-01",
   // ポイ活・すきま時間
   "2026-10-11_fukugyo-poikatsu-point-zeikin": "poikatsu/tax/point-tax-01",
   "2026-10-24_fukugyo-point-site-koukan-shikko": "poikatsu/points/expiry-exchange-01",
   "2026-12-19_fukugyo-poikatsu-mihanei": "poikatsu/points/not-credited-01",
   "2026-12-18_fukugyo-poikatsu-app-kengen": "poikatsu/apps/permissions-01",
   "fukugyo-poikatsu-anzen-zeikin": "poikatsu/safety/suspicious-offers-01",
+  "2027-02-02_fukugyo-poikatsu-survey-meiwaku": "poikatsu/safety/survey-spam-01",
   // 副業のトラブル対策
   "fukugyo-task-soudan-kensu-suii": "trouble/scam/task-jobs-01",
   "2026-10-20_fukugyo-kouka-sapoto-cooling-off": "trouble/contract/cooling-off-01",
   "2026-12-08_fukugyo-mibarai-taiou": "trouble/payment/unpaid-01",
+  "2027-01-15_fukugyo-furikomi-go-taio": "trouble/scam/after-transfer-01",
+  "2027-01-29_fukugyo-mibunsho-teishutsu": "trouble/scam/id-submission-01",
+  "2027-02-15_fukugyo-yujin-multi-mikiwame": "trouble/scam/mlm-invitation-01",
   // 投資・資産形成
   "fukugyo-shunyu-okiba-nisa": "invest/saving/nisa-allocation-01",
   "2026-12-15_fukugyo-nozei-shikin": "invest/saving/tax-reserve-01",
   "2026-11-27_fukugyo-ideco": "invest/pension/ideco-01",
   "2026-10-30_fukugyo-tokutei-koza-kakutei-shinkoku": "invest/stocks/specific-account-01",
+  "2027-02-08_fukugyo-shunyu-bara-seikatsuhi": "invest/saving/emergency-fund-01",
 };
 
 // 記事slug(ファイル名から.mdを除いたもの)から、/posts/ 以下のパス(先頭スラッシュなし)を返す。未登録はslugそのもの。

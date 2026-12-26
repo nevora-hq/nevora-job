@@ -88,7 +88,7 @@ for (const [key, nums] of groups) {
 }
 // (g)
 for (const [slug, art] of articles) {
-  const re = /\/posts\/([^\s)"'#?\]>]+)/g;
+  const re = /(?<![A-Za-z0-9_.-])\/posts\/([^\s)"'#?\]>]+)/g;
   let m;
   while ((m = re.exec(art.raw))) {
     let target = m[1];
