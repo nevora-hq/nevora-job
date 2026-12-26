@@ -32,6 +32,7 @@ const PERMALINKS = {
   "2026-12-12_fukugyo-minaoshi-kijun": "start/review/continue-or-quit-01",
   "fukugyo-jinzu-data-hajimekata": "start/statistics/side-job-ratio-01",
   "2027-02-09_fukugyo-sns-honmei-kaisha": "start/sns/anonymous-posting-01",
+  "2027-02-23_fukugyo-kazoku-sodan": "start/family/talking-01",
   // 副業の基礎知識
   "2026-09-11_fukugyo-data-de-miru-genjo": "basics/statistics/headcount-trend-01",
   "fukugyo-kigyo-ninchi-wariai": "basics/company-rules/permission-rate-01",
@@ -50,12 +51,14 @@ const PERMALINKS = {
   "2026-09-29_fukugyo-keihi-kaji-anbun": "tax/expenses/home-ratio-01",
   "2026-12-25_fukugyo-shakai-hoken": "tax/insurance/side-job-enrollment-01",
   "2027-01-19_fukugyo-furusato-wanstop": "tax/furusato/one-stop-01",
+  "2027-02-26_fukugyo-kigengo-shinkoku": "tax/filing/late-filing-01",
   // 在宅ワーク・働き方
   "fukugyo-zaitaku-jikan-kenko": "work-style/working-hours/aggregation-01",
   "2026-09-22_fukugyo-jikan-nenshutsu": "work-style/time/finding-slots-01",
   "2026-12-01_fukugyo-jikyu-kansan": "work-style/time/hourly-rate-01",
   "2026-10-11_fukugyo-rosai-fukugyo-kega": "work-style/safety/workers-comp-01",
   "2026-10-16_fukugyo-kaisha-pc-shiyo": "work-style/company-property/pc-use-01",
+  "2027-02-19_fukugyo-heijitsu-yoru-tsukare": "work-style/fatigue/weeknight-01",
   // Webライティング
   "fukugyo-webwriting-anken-kakutoku": "writing/getting-jobs/no-experience-01",
   "2026-11-06_fukugyo-webwriter-tanka-koushou": "writing/rates/negotiation-01",
@@ -87,6 +90,7 @@ const PERMALINKS = {
   "2026-10-11_fukugyo-blog-affiliate-shikumi-okane": "blog-affiliate/asp/payment-flow-01",
   "2026-11-10_fukugyo-blog-keihi-server": "blog-affiliate/expenses/server-domain-01",
   "2027-01-05_fukugyo-blog-free-sozai-kiyaku": "blog-affiliate/materials/free-images-01",
+  "2027-02-27_fukugyo-self-affiliate-kiyaku": "blog-affiliate/asp/self-affiliate-01",
   // スキル販売・クラウドソーシング
   "fukugyo-freelance-ho-torihiki": "skill-market/law/freelance-act-01",
   "2026-10-13_fukugyo-coconala-tesuryo-tedori": "skill-market/fees/coconala-01",
@@ -94,6 +98,7 @@ const PERMALINKS = {
   "2026-12-29_fukugyo-skill-chokusetsu-torihiki": "skill-market/risk/direct-dealing-01",
   "2026-10-02_fukugyo-shigoto-nyushu-keiro": "skill-market/getting-jobs/channels-01",
   "2027-01-08_fukugyo-coconala-shuppin-skill": "skill-market/selling/listing-01",
+  "2027-02-16_fukugyo-coconala-tsuika-sagyo": "skill-market/selling/extra-requests-01",
   // ポイ活・すきま時間
   "2026-10-11_fukugyo-poikatsu-point-zeikin": "poikatsu/tax/point-tax-01",
   "2026-10-24_fukugyo-point-site-koukan-shikko": "poikatsu/points/expiry-exchange-01",
